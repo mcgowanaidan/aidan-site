@@ -55,6 +55,7 @@
   .vita-contact-block { font-size: 0.78rem; color: var(--ink-3); line-height: 1.9; }
   .vita-contact-block a { color: var(--ink-3); text-decoration: none; transition: color 0.15s; }
   .vita-contact-block a:hover { color: var(--accent); }
+  .vita-contact-mobile { display: none; }
   .vita-lists { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5px; background: var(--paper-2); border-bottom: 1.5px solid var(--paper-2); }
   .vita-list-cell { background: var(--paper); padding: 1.25rem 1.5rem; }
   .vita-list-heading { font-size: 0.65rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); font-weight: 500; margin-bottom: 0.6rem; }
@@ -100,6 +101,14 @@
     .vita-lists { grid-template-columns: 1fr; }
     .vita-misc { grid-template-columns: 1fr; }
     .vita-stats { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 640px) {
+    .vita-top-row { grid-template-columns: 130px 1fr; }
+    .vita-name { font-size: 1.1rem; }
+    .vita-identity { padding: 1rem 1rem; gap: 0.75rem; }
+    .vita-contact-block { display: none; }
+    .vita-contact-mobile { display: block; font-size: 0.78rem; color: var(--ink-3); line-height: 1.8; padding: 1rem 1.25rem; border-top: 1px solid var(--paper-2); background: var(--paper); }
+    .vita-contact-mobile a { color: var(--ink-3); text-decoration: none; }
   }
   @media (max-width: 640px) {
     nav { padding: 0.75rem 1rem; flex-direction: column; align-items: flex-start; gap: 0.5rem; }
@@ -171,6 +180,12 @@
             <a href="mailto:aidanmcgowan2@gmail.com">aidanmcgowan2@gmail.com</a>
           </div>
         </div>
+      </div>
+
+      <div class="vita-contact-mobile">
+        New York, NY &nbsp;·&nbsp; Est. Arlington, VA<br>
+        UVA &nbsp;·&nbsp; Econ &amp; Gov't &nbsp;·&nbsp; Bishop O'Connell HS<br>
+        <a href="mailto:aidanmcgowan2@gmail.com">aidanmcgowan2@gmail.com</a>
       </div>
 
       <div class="vita-lists">
