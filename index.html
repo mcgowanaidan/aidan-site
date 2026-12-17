@@ -55,7 +55,6 @@
   .vita-contact-block { font-size: 0.78rem; color: var(--ink-3); line-height: 1.9; }
   .vita-contact-block a { color: var(--ink-3); text-decoration: none; transition: color 0.15s; }
   .vita-contact-block a:hover { color: var(--accent); }
-  .vita-contact-mobile { display: none; }
   .vita-lists { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5px; background: var(--paper-2); border-bottom: 1.5px solid var(--paper-2); }
   .vita-list-cell { background: var(--paper); padding: 1.25rem 1.5rem; }
   .vita-list-heading { font-size: 0.65rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); font-weight: 500; margin-bottom: 0.6rem; }
@@ -104,11 +103,10 @@
   }
   @media (max-width: 640px) {
     .vita-top-row { grid-template-columns: 130px 1fr; }
-    .vita-name { font-size: 1.1rem; }
-    .vita-identity { padding: 1rem 1rem; gap: 0.75rem; }
-    .vita-contact-block { display: none; }
-    .vita-contact-mobile { display: block; font-size: 0.78rem; color: var(--ink-3); line-height: 1.8; padding: 1rem 1.25rem; border-top: 1px solid var(--paper-2); background: var(--paper); }
-    .vita-contact-mobile a { color: var(--ink-3); text-decoration: none; }
+    .vita-name { font-size: 1.05rem; }
+    .vita-name-label { font-size: 0.62rem; }
+    .vita-identity { padding: 0.9rem 1rem; gap: 0.6rem; }
+    .vita-contact-block { font-size: 0.7rem; line-height: 1.7; }
   }
   @media (max-width: 640px) {
     nav { padding: 0.75rem 1rem; flex-direction: column; align-items: flex-start; gap: 0.5rem; }
@@ -180,12 +178,6 @@
             <a href="mailto:aidanmcgowan2@gmail.com">aidanmcgowan2@gmail.com</a>
           </div>
         </div>
-      </div>
-
-      <div class="vita-contact-mobile">
-        New York, NY &nbsp;·&nbsp; Est. Arlington, VA<br>
-        UVA &nbsp;·&nbsp; Econ &amp; Gov't &nbsp;·&nbsp; Bishop O'Connell HS<br>
-        <a href="mailto:aidanmcgowan2@gmail.com">aidanmcgowan2@gmail.com</a>
       </div>
 
       <div class="vita-lists">
@@ -273,51 +265,6 @@
     </div>
   </section>
 
-  <section>
-    <p class="section-label">By the numbers</p>
-    <div class="stats-grid">
-      <div class="stat-cell">
-        <div class="stat-number">4<em>:28</em></div>
-        <div class="stat-label">Marathon finish time</div>
-        <div class="stat-qualifier">NYC 2025</div>
-      </div>
-      <div class="stat-cell">
-        <div class="stat-number">120<em>+</em></div>
-        <div class="stat-label">Movies ranked</div>
-        <div class="stat-qualifier">And counting</div>
-      </div>
-      <div class="stat-cell">
-        <div class="stat-number"><em>0</em></div>
-        <div class="stat-label">Jets Super Bowl wins</div>
-        <div class="stat-qualifier">In my lifetime</div>
-      </div>
-      <div class="stat-cell">
-        <div class="stat-number">6</div>
-        <div class="stat-label">10 Things volumes published</div>
-        <div class="stat-qualifier">Yes & No</div>
-      </div>
-      <div class="stat-cell">
-        <div class="stat-number">15<em>+</em></div>
-        <div class="stat-label">Articles published</div>
-        <div class="stat-qualifier">On this site</div>
-      </div>
-      <div class="stat-cell">
-        <div class="stat-number">40<em>+</em></div>
-        <div class="stat-label">Books read in 2026</div>
-        <div class="stat-qualifier">And ranked</div>
-      </div>
-      <div class="stat-cell">
-        <div class="stat-number">1<em>.5</em></div>
-        <div class="stat-label">Years living in New York</div>
-        <div class="stat-qualifier">Since June 2025</div>
-      </div>
-      <div class="stat-cell">
-        <div class="stat-number"><em>∞</em></div>
-        <div class="stat-label">Stella Artois consumed</div>
-        <div class="stat-qualifier">Unverified</div>
-      </div>
-    </div>
-  </section>
 </main>
 
 <footer>
