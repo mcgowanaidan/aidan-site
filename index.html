@@ -43,18 +43,64 @@
   section { max-width: calc(var(--max) + 4rem); margin: 0 auto; padding: 4rem 2.5rem 6rem; }
   .section-label { font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); font-weight: 500; margin-bottom: 2rem; display: flex; align-items: center; gap: 1rem; }
   .section-label::after { content: ''; flex: 1; max-width: 60px; height: 1px; background: var(--accent); opacity: 0.4; }
+  /* VITALS */
+  .vita { background: var(--paper); border: 1.5px solid var(--paper-2); overflow: hidden; }
+  .vita-top-row { display: grid; grid-template-columns: 220px 1fr; border-bottom: 1.5px solid var(--paper-2); }
+  .vita-photo { background: var(--paper-2); display: flex; align-items: center; justify-content: center; font-size: 0.72rem; color: var(--ink-3); letter-spacing: 0.06em; min-height: 240px; border-right: 1.5px solid var(--paper-2); overflow: hidden; }
+  .vita-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .vita-identity { padding: 1.75rem 2.25rem; display: flex; flex-direction: column; justify-content: space-between; gap: 1rem; }
+  .vita-name-label { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); font-weight: 500; margin-bottom: 0.4rem; }
+  .vita-name { font-family: var(--serif); font-size: 2rem; letter-spacing: -0.03em; line-height: 1.1; color: var(--ink); margin-bottom: 0.4rem; }
+  .vita-name em { font-style: italic; color: var(--accent); }
+  .vita-contact-block { font-size: 0.78rem; color: var(--ink-3); line-height: 1.9; }
+  .vita-contact-block a { color: var(--ink-3); text-decoration: none; transition: color 0.15s; }
+  .vita-contact-block a:hover { color: var(--accent); }
+  .vita-lists { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5px; background: var(--paper-2); border-bottom: 1.5px solid var(--paper-2); }
+  .vita-list-cell { background: var(--paper); padding: 1.25rem 1.5rem; }
+  .vita-list-heading { font-size: 0.65rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); font-weight: 500; margin-bottom: 0.6rem; }
+  .vita-list-items { list-style: none; }
+  .vita-list-items li { font-size: 0.85rem; color: var(--ink-2); padding: 0.2rem 0; border-bottom: 0.5px solid var(--paper-2); display: flex; gap: 0.6rem; align-items: baseline; }
+  .vita-list-items li:last-child { border-bottom: none; }
+  .vita-list-num { font-size: 0.65rem; color: var(--ink-3); min-width: 14px; }
+  .vita-misc { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5px; background: var(--paper-2); border-bottom: 1.5px solid var(--paper-2); }
+  .vita-misc-cell { background: var(--paper); padding: 1.25rem 1.5rem; }
+  .vita-misc-heading { font-size: 0.65rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); font-weight: 500; margin-bottom: 0.5rem; }
+  .vita-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .vita-tag { font-size: 0.78rem; color: var(--ink-2); background: var(--paper-2); padding: 2px 10px; }
+  .vita-physicals { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+  .vita-phys-n { font-family: var(--serif); font-size: 1.3rem; letter-spacing: -0.02em; color: var(--ink); line-height: 1; }
+  .vita-phys-n em { font-style: italic; color: var(--accent); }
+  .vita-phys-l { font-size: 0.6rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); margin-top: 2px; }
+  .vita-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5px; background: var(--paper-2); }
+  .vita-stat { background: var(--paper); padding: 1.1rem 1.5rem; }
+  .vita-stat-n { font-family: var(--serif); font-size: 1.4rem; letter-spacing: -0.03em; color: var(--ink); line-height: 1; }
+  .vita-stat-n em { font-style: italic; color: var(--accent); }
+  .vita-stat-l { font-size: 0.6rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); margin-top: 3px; }
   .writing-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5px; background: var(--paper-2); border: 1.5px solid var(--paper-2); }
   .writing-card { background: var(--paper); padding: 2rem 2rem 1.75rem; text-decoration: none; color: inherit; transition: background 0.15s; display: block; }
   .writing-card:hover { background: #fff; }
   .writing-card-date { font-size: 0.75rem; color: var(--ink-3); letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 0.75rem; }
   .writing-card h3 { font-family: var(--serif); font-size: 1.2rem; line-height: 1.35; color: var(--ink); margin-bottom: 0.6rem; letter-spacing: -0.01em; }
   .writing-card p { font-size: 0.9rem; color: var(--ink-2); line-height: 1.55; }
+  .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5px; background: var(--paper-2); border: 1.5px solid var(--paper-2); }
+  .stat-cell { background: var(--paper); padding: 2rem 1.75rem; }
+  .stat-number { font-family: var(--serif); font-size: clamp(2.2rem, 4vw, 3.2rem); line-height: 1; letter-spacing: -0.03em; color: var(--ink); margin-bottom: 0.5rem; }
+  .stat-number em { font-style: italic; color: var(--accent); }
+  .stat-label { font-size: 0.8rem; color: var(--ink-2); line-height: 1.4; }
+  .stat-qualifier { font-size: 0.72rem; color: var(--ink-3); letter-spacing: 0.04em; text-transform: uppercase; margin-top: 0.35rem; }
   footer { border-top: 1px solid var(--paper-2); padding: 2.5rem; display: flex; justify-content: space-between; align-items: center; max-width: calc(var(--max) + 4rem); margin: 0 auto; }
   footer span { font-size: 0.82rem; color: var(--ink-3); }
   footer .footer-links { display: flex; gap: 1.5rem; }
   footer a { font-size: 0.82rem; color: var(--ink-3); text-decoration: none; transition: color 0.15s; }
   footer a:hover { color: var(--ink); }
   @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+  @media (max-width: 900px) {
+    .stats-grid { grid-template-columns: repeat(2, 1fr); }
+    .vita-top-row { grid-template-columns: 160px 1fr; }
+    .vita-lists { grid-template-columns: 1fr; }
+    .vita-misc { grid-template-columns: 1fr; }
+    .vita-stats { grid-template-columns: repeat(2, 1fr); }
+  }
   @media (max-width: 640px) {
     nav { padding: 0.75rem 1rem; flex-direction: column; align-items: flex-start; gap: 0.5rem; }
     .nav-links { gap: 1.25rem; overflow-x: auto; -webkit-overflow-scrolling: touch; flex-wrap: nowrap; width: 100%; padding-bottom: 2px; scrollbar-width: none; }
@@ -109,6 +155,85 @@
   </div>
 
   <section>
+    <p class="section-label">Who I am</p>
+    <div class="vita">
+
+      <div class="vita-top-row">
+        <div class="vita-photo"><img src="vitals-photo.jpg" alt="Aidan McGowan"></div>
+        <div class="vita-identity">
+          <div>
+            <div class="vita-name-label">Aidan McGowan</div>
+            <div class="vita-name">IB Associate –&nbsp;<em>Cantor Fitzgerald</em></div>
+          </div>
+          <div class="vita-contact-block">
+            New York, NY &nbsp;·&nbsp; Est. Arlington, VA<br>
+            UVA &nbsp;·&nbsp; Econ &amp; Gov't &nbsp;·&nbsp; Bishop O'Connell HS<br>
+            <a href="mailto:aidanmcgowan2@gmail.com">aidanmcgowan2@gmail.com</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="vita-lists">
+        <div class="vita-list-cell">
+          <div class="vita-list-heading">Top Movies</div>
+          <ul class="vita-list-items">
+            <li><span class="vita-list-num">1.</span>Top Gun: Maverick</li>
+            <li><span class="vita-list-num">2.</span>Whiplash</li>
+            <li><span class="vita-list-num">3.</span>Shawshank Redemption</li>
+          </ul>
+        </div>
+        <div class="vita-list-cell">
+          <div class="vita-list-heading">Top Books</div>
+          <ul class="vita-list-items">
+            <li><span class="vita-list-num">1.</span>The Only One Left</li>
+            <li><span class="vita-list-num">2.</span>Look Closer</li>
+            <li><span class="vita-list-num">3.</span>The Woman in Cabin 10</li>
+          </ul>
+        </div>
+        <div class="vita-list-cell">
+          <div class="vita-list-heading">Top Locations</div>
+          <ul class="vita-list-items">
+            <li><span class="vita-list-num">1.</span>New York, NY</li>
+            <li><span class="vita-list-num">2.</span>The Outer Banks</li>
+            <li><span class="vita-list-num">3.</span>Southern California</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="vita-misc">
+        <div class="vita-misc-cell">
+          <div class="vita-misc-heading">Affiliations</div>
+          <div class="vita-tags">
+            <span class="vita-tag">Catholic</span>
+            <span class="vita-tag">Conservative</span>
+            <span class="vita-tag">New York Jets</span>
+            <span class="vita-tag">Washington Nationals</span>
+            <span class="vita-tag">Chelsea Piers Fitness</span>
+          </div>
+        </div>
+        <div class="vita-misc-cell">
+          <div class="vita-misc-heading">Vitals</div>
+          <div class="vita-physicals">
+            <div><div class="vita-phys-n">5<em>'10.5"</em></div><div class="vita-phys-l">Height</div></div>
+            <div><div class="vita-phys-n">175</div><div class="vita-phys-l">Weight (lbs)</div></div>
+            <div><div class="vita-phys-n">195</div><div class="vita-phys-l">Bench (lbs)</div></div>
+            <div><div class="vita-phys-n">225</div><div class="vita-phys-l">Squat (lbs)</div></div>
+            <div><div class="vita-phys-n">275</div><div class="vita-phys-l">Deadlift (lbs)</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="vita-stats">
+        <div class="vita-stat"><div class="vita-stat-n">4<em>:28</em></div><div class="vita-stat-l">Marathon</div></div>
+        <div class="vita-stat"><div class="vita-stat-n">120<em>+</em></div><div class="vita-stat-l">Movies ranked</div></div>
+        <div class="vita-stat"><div class="vita-stat-n">50<em>+</em></div><div class="vita-stat-l">Books read</div></div>
+        <div class="vita-stat"><div class="vita-stat-n">15<em>+</em></div><div class="vita-stat-l">Articles</div></div>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
     <p class="section-label">Recent writing</p>
     <div class="writing-grid">
       <a href="posts/bookclub1.html" class="writing-card">
@@ -130,6 +255,52 @@
         <h3 style="font-size:1.6rem;letter-spacing:-0.02em;">More →</h3>
         <p style="font-size:0.85rem;">All writing</p>
       </a>
+    </div>
+  </section>
+
+  <section>
+    <p class="section-label">By the numbers</p>
+    <div class="stats-grid">
+      <div class="stat-cell">
+        <div class="stat-number">4<em>:28</em></div>
+        <div class="stat-label">Marathon finish time</div>
+        <div class="stat-qualifier">NYC 2025</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-number">120<em>+</em></div>
+        <div class="stat-label">Movies ranked</div>
+        <div class="stat-qualifier">And counting</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-number"><em>0</em></div>
+        <div class="stat-label">Jets Super Bowl wins</div>
+        <div class="stat-qualifier">In my lifetime</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-number">6</div>
+        <div class="stat-label">10 Things volumes published</div>
+        <div class="stat-qualifier">Yes & No</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-number">15<em>+</em></div>
+        <div class="stat-label">Articles published</div>
+        <div class="stat-qualifier">On this site</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-number">40<em>+</em></div>
+        <div class="stat-label">Books read in 2026</div>
+        <div class="stat-qualifier">And ranked</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-number">1<em>.5</em></div>
+        <div class="stat-label">Years living in New York</div>
+        <div class="stat-qualifier">Since June 2025</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-number"><em>∞</em></div>
+        <div class="stat-label">Stella Artois consumed</div>
+        <div class="stat-qualifier">Unverified</div>
+      </div>
     </div>
   </section>
 </main>
