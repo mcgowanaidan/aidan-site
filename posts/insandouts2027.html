@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2027 Ins and Outs — Aidan McGowan</title>
+<meta name="description" content="Aidan McGowan's Ins and Outs for 2027.">
+<meta name="author" content="Aidan McGowan">
+<meta property="og:title" content="2027 Ins and Outs — Aidan McGowan">
+<meta property="og:url" content="https://aidanmcgowan.live/posts/insandouts2027.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --ink: #111110; --ink-2: #555552; --ink-3: #999996; --paper: #fafaf8; --paper-2: #f0f0ec; --accent: #c8502a; --serif: 'DM Serif Display', Georgia, serif; --sans: 'DM Sans', system-ui, sans-serif; --max: 680px; }
+  html { scroll-behavior: smooth; }
+  body { font-family: var(--sans); background: var(--paper); color: var(--ink); font-size: 17px; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+  nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; padding: 1.25rem 2.5rem; display: flex; justify-content: space-between; align-items: center; background: rgba(250,250,248,0.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--paper-2); overflow-x: auto; }
+  .nav-name { font-family: var(--serif); font-size: 1.1rem; color: var(--ink); text-decoration: none; letter-spacing: -0.01em; }
+  .nav-links { display: flex; gap: 2rem; list-style: none; flex-shrink: 0; }
+  .nav-links a { font-size: 0.85rem; font-weight: 400; color: var(--ink-2); text-decoration: none; letter-spacing: 0.04em; text-transform: uppercase; transition: color 0.15s; }
+  .nav-links a:hover, .nav-links a.active { color: var(--ink); }
+  .article-header { max-width: calc(var(--max) + 4rem); margin: 0 auto; padding: 9rem 2.5rem 3rem; }
+  .article-meta { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem; }
+  .article-tag { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); font-weight: 500; }
+  .article-date { font-size: 0.78rem; color: var(--ink-3); letter-spacing: 0.04em; }
+  .article-meta-divider { width: 3px; height: 3px; background: var(--ink-3); border-radius: 50%; }
+  .article-header h1 { font-family: var(--serif); font-size: clamp(2rem, 5vw, 3.2rem); letter-spacing: -0.03em; line-height: 1.1; color: var(--ink); animation: fadeUp 0.5s 0.1s both; }
+  .article-body { max-width: calc(var(--max) + 4rem); margin: 0 auto; padding: 0 2.5rem 6rem; }
+  .article-divider { border: none; border-top: 1px solid var(--paper-2); margin: 2.5rem 0; }
+  .article-content p { color: var(--ink-2); margin-bottom: 0.75rem; line-height: 1.8; font-size: 1.02rem; }
+  .article-content p:last-child { margin-bottom: 0; }
+
+  /* Ins / Outs list styling */
+  .io-section { margin: 2.5rem 0; }
+  .io-label { font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 500; color: var(--accent); margin-bottom: 1.25rem; display: flex; align-items: center; gap: 1rem; }
+  .io-label::after { content: ''; flex: 1; max-width: 48px; height: 1px; background: var(--accent); opacity: 0.4; }
+  .io-item { border-top: 1px solid var(--paper-2); padding: 1.5rem 0; }
+  .io-item:last-child { border-bottom: 1px solid var(--paper-2); }
+  .io-item-title { font-family: var(--serif); font-size: 1.25rem; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 0.6rem; line-height: 1.2; }
+  .io-item-body { font-size: 0.98rem; color: var(--ink-2); line-height: 1.8; }
+
+  .article-footer { margin-top: 4rem; padding-top: 2rem; border-top: 1px solid var(--paper-2); display: flex; justify-content: space-between; align-items: center; }
+  .back-link { font-size: 0.85rem; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-2); text-decoration: none; display: flex; align-items: center; gap: 0.5rem; transition: color 0.15s; }
+  .back-link:hover { color: var(--ink); }
+  footer { border-top: 1px solid var(--paper-2); padding: 2.5rem; display: flex; justify-content: space-between; align-items: center; max-width: calc(var(--max) + 4rem); margin: 0 auto; }
+  footer span { font-size: 0.82rem; color: var(--ink-3); }
+  footer .footer-links { display: flex; gap: 1.5rem; }
+  footer a { font-size: 0.82rem; color: var(--ink-3); text-decoration: none; transition: color 0.15s; }
+  footer a:hover { color: var(--ink); }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+  @media (max-width: 640px) {
+    nav { padding: 0.75rem 1rem; flex-direction: column; align-items: flex-start; gap: 0.5rem; }
+    .nav-links { gap: 1.25rem; overflow-x: auto; -webkit-overflow-scrolling: touch; flex-wrap: nowrap; width: 100%; padding-bottom: 2px; scrollbar-width: none; }
+    .nav-links::-webkit-scrollbar { display: none; }
+    .nav-links a { white-space: nowrap; }
+    nav { padding: 1rem 1.25rem; }
+    .article-header { padding: 7rem 1.25rem 2.5rem; }
+    .article-body { padding: 0 1.25rem 4rem; }
+    footer { flex-direction: column; gap: 1rem; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="../index.html" class="nav-name">Aidan McGowan</a>
+  <ul class="nav-links">
+    <li><a href="../about.html">About</a></li>
+    <li><a href="../experience.html">Experience</a></li>
+    <li><a href="../writing.html" class="active">Writing</a></li>
+    <li><a href="../rankings.html">Rankings</a></li>
+    <li><a href="../achievements.html">Achievements</a></li>
+    <li><a href="../tenthings.html">10 Things</a></li>
+    <li><a href="../contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="article-header">
+  <div class="article-meta">
+    <span class="article-tag">Lifestyle</span>
+    <span class="article-meta-divider"></span>
+    <span class="article-date">December 2026</span>
+  </div>
+  <h1>2027 Ins and Outs</h1>
+</div>
+
+<div class="article-body">
+  <div class="article-content">
+
+    <div class="io-section">
+      <div class="io-label">In</div>
+
+      <div class="io-item">
+        <div class="io-item-title">Physical Combat</div>
+        <div class="io-item-body">
+          <p>I went snowboarding last week for three days. I had a really good first two days but by the third – whether it was due to the influx of crowds, the poor conditions in both the sky and on the ground, or my own lack of mental fortitude – I found myself snowboarding afraid and thus appearing as quite the unskilled boarder.</p>
+          <p>This is unacceptable. In high school I put my body in front of 11 defenders 100 times a day and was knocked unconscious twice, popping up both times immediately. I was struck in the face with a line drive in the batting cages from point blank range and I didn't stumble. A seven-foot-tall basketball center dove for a loose ball on top of me fracturing my hip, and I continued to play through it without going to the doctor for two weeks.</p>
+          <p>The toughness we had as children should not fade as we age; if anything, it should grow as we are more likely to find ourselves in life-or-death, fight-or-flight situations. Physical combat is an artificial way to push my comfort zone and reduce the fear of everyday injury and death.</p>
+        </div>
+      </div>
+
+      <div class="io-item">
+        <div class="io-item-title">Reading Nonfiction</div>
+        <div class="io-item-body">
+          <p>I read 52 books last year. The vast, vast majority were fiction. They were awesome. I love reading. It is a new favorite hobby of mine. I feel I am more of an empath. But by doing so, I closed myself off to a complete other half of the world over there. While fiction is excellent for relating to characters, developing emotions, and small talk at the functions, nonfiction would be more helpful professionally long-term – and there are so many books I've seen that I think, "I would love to read that" – but I just never have. This year we'll get to a few.</p>
+        </div>
+      </div>
+
+      <div class="io-item">
+        <div class="io-item-title">Documentaries</div>
+        <div class="io-item-body">
+          <p>Like nonfiction – but far easier to get through. Who wants to be the guy that knows nothing about the Osama Bin Laden raid? Or the Battle of Berlin? Imagine meeting the love of your life and she wants to have a riff off on the Chernobyl disaster, and you can't contribute to the conversation?</p>
+        </div>
+      </div>
+
+      <div class="io-item">
+        <div class="io-item-title">Setting PRs</div>
+        <div class="io-item-body">
+          <p>Last year was big for boxing, yoga, stretching, running marathons, and reading books. This year, we are done beating around the bush. This is my 26-year-old body and while I know the peak is still a long way away, there is no excuse not to be as strong and chiseled as ever before. We are getting to 225 on the bench and 275 on the squat by December 2027.</p>
+        </div>
+      </div>
+
+      <div class="io-item">
+        <div class="io-item-title">Dark Liquor</div>
+        <div class="io-item-body">
+          <p>I'm having this problem where I go out with my friends and just crush beers – and it is an amazing time, every single time. What is not amazing is the amount of liquid that enters the body, the augmentation of the face that transpires as a result, and the financial burden of buying 12 pack after 12 pack when an inexpensive bottle of whiskey gets the job done 40 ways from Sunday.</p>
+        </div>
+      </div>
+
+      <div class="io-item">
+        <div class="io-item-title">Writing Things Down</div>
+        <div class="io-item-body">
+          <p>I am a genius. I have so many good ideas.</p>
+          <p>Unfortunately, there is no proof.</p>
+          <p>That ends this year. We are carrying around a notebook and writing down the things we see, the people we meet, the stories and jokes we hear, the ideas we create.</p>
+        </div>
+      </div>
+
+      <div class="io-item">
+        <div class="io-item-title">Filming Moments With Your Friends</div>
+        <div class="io-item-body">
+          <p>Somewhere along the way it became feminine for boys to remember good times they have with each other. If that's feminine, then look out for me at the next Women's Rights march. Grab the cheap old camera off Facebook Marketplace and film a trip or an event with your absolute boys.</p>
+        </div>
+      </div>
+
+      <div class="io-item">
+        <div class="io-item-title">Red Solo Cups</div>
+        <div class="io-item-body">
+          <p>Red solo cups rock. They don't have to be for beer, a party, a mixed drink. Start your day off with water and creatine in a solo cup. Just a little something different. It's exciting, it's young, and you don't have to throw it in the dishwasher.</p>
+        </div>
+      </div>
+    </div>
+
+    <hr class="article-divider">
+
+    <div class="io-section">
+      <div class="io-label">Out</div>
+
+      <div class="io-item">
+        <div class="io-item-title">Scrolling on Twitter</div>
+        <div class="io-item-body">
+          <p>There are too many activities. Life is too exciting. And Twitter is too addicting. We can't keep letting it rob us of our limited time on this earth.</p>
+        </div>
+      </div>
+
+      <div class="io-item">
+        <div class="io-item-title">Catching Up Over Drinks</div>
+        <div class="io-item-body">
+          <p>Drinks are boring. No one creates new memories over one coffee or one beer.</p>
+          <p>You do create new memories riding the ferry, or doing 500 push-ups in Central Park, or trying a new grocery store, or attending a book reading, or running down the Westside Highway, or walking up the stairs at the New York Public Library, or buying your mom a card.</p>
+          <p>All of these regular activities should be done with friends – they make the mundane activities fun, and you have a far greater likelihood of making a memory to talk about at your next hangout than if you were to just sip drip coffees in a Starbucks while maintaining eye contact ~10% of the time.</p>
+        </div>
+      </div>
+
+      <div class="io-item">
+        <div class="io-item-title">Postponing</div>
+        <div class="io-item-body">
+          <p>We are not waiting around to do things anymore, our time is far too valuable, and we are not letting looming tasks hang over our heads and create unnecessary anxiety.</p>
+          <p>We are not planning when the best time to text someone is – when we have the thought, we are sending it. When we want to host the event, we are planning it, not waiting for everyone to be in town. When we want steak for dinner, we are walking ourselves to Trader Joe's and buying the premium cuts.</p>
+        </div>
+      </div>
+
+      <div class="io-item">
+        <div class="io-item-title">Half-Baked Takes</div>
+        <div class="io-item-body">
+          <p>I do this a lot where I have a take or I write an article or I make a stand and I don't have nearly enough background knowledge on it. I like to qualify my statement by saying "I'm not an expert on it" – but that is just a loser's way out. There is no pride in being less than certain. Anyone can do that. From now on when we are making claims, we are making them with omniscience, confidence, and certitude.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="article-footer">
+      <a href="../writing.html" class="back-link">← All writing</a>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <span>© 2026 Aidan McGowan</span>
+  <div class="footer-links">
+    <a href="https://www.linkedin.com/in/aidan-mcgowan-656474179/">LinkedIn</a>
+    <a href="https://x.com/mcgowanaidan_?s=21">Twitter</a>
+    <a href="mailto:aidanmcgowan2@gmail.com">Email</a>
+  </div>
+</footer>
+
+</body>
+</html>
