@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026 Ins and Outs — Aidan McGowan</title>
+<meta name="description" content="Aidan McGowan's Ins and Outs for 2026.">
+<meta name="author" content="Aidan McGowan">
+<meta property="og:title" content="2026 Ins and Outs — Aidan McGowan">
+<meta property="og:url" content="https://aidanmcgowan.live/posts/insandouts2026.html">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --ink: #111110; --ink-2: #555552; --ink-3: #999996; --paper: #fafaf8; --paper-2: #f0f0ec; --accent: #c8502a; --serif: 'DM Serif Display', Georgia, serif; --sans: 'DM Sans', system-ui, sans-serif; --max: 680px; }
+  html { scroll-behavior: smooth; }
+  body { font-family: var(--sans); background: var(--paper); color: var(--ink); font-size: 17px; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+  nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; padding: 1.25rem 2.5rem; display: flex; justify-content: space-between; align-items: center; background: rgba(250,250,248,0.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--paper-2); overflow-x: auto; }
+  .nav-name { font-family: var(--serif); font-size: 1.1rem; color: var(--ink); text-decoration: none; letter-spacing: -0.01em; }
+  .nav-links { display: flex; gap: 2rem; list-style: none; flex-shrink: 0; }
+  .nav-links a { font-size: 0.85rem; font-weight: 400; color: var(--ink-2); text-decoration: none; letter-spacing: 0.04em; text-transform: uppercase; transition: color 0.15s; }
+  .nav-links a:hover, .nav-links a.active { color: var(--ink); }
+  .article-header { max-width: calc(var(--max) + 4rem); margin: 0 auto; padding: 9rem 2.5rem 3rem; }
+  .article-meta { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem; }
+  .article-tag { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); font-weight: 500; }
+  .article-date { font-size: 0.78rem; color: var(--ink-3); letter-spacing: 0.04em; }
+  .article-meta-divider { width: 3px; height: 3px; background: var(--ink-3); border-radius: 50%; }
+  .article-header h1 { font-family: var(--serif); font-size: clamp(2rem, 5vw, 3.2rem); letter-spacing: -0.03em; line-height: 1.1; color: var(--ink); animation: fadeUp 0.5s 0.1s both; }
+  .article-body { max-width: calc(var(--max) + 4rem); margin: 0 auto; padding: 0 2.5rem 6rem; }
+  .article-divider { border: none; border-top: 1px solid var(--paper-2); margin: 2.5rem 0; }
+  .article-content p { color: var(--ink-2); margin-bottom: 0.75rem; line-height: 1.8; font-size: 1.02rem; }
+  .article-content p:last-child { margin-bottom: 0; }
+
+  /* Ins / Outs list styling */
+  .io-section { margin: 2.5rem 0; }
+  .io-label { font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 500; color: var(--accent); margin-bottom: 1.25rem; display: flex; align-items: center; gap: 1rem; }
+  .io-label::after { content: ''; flex: 1; max-width: 48px; height: 1px; background: var(--accent); opacity: 0.4; }
+  .io-item { border-top: 1px solid var(--paper-2); padding: 1.5rem 0; }
+  .io-item:last-child { border-bottom: 1px solid var(--paper-2); }
+  .io-item-title { font-family: var(--serif); font-size: 1.25rem; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 0.6rem; line-height: 1.2; }
+  .io-item-body { font-size: 0.98rem; color: var(--ink-2); line-height: 1.8; }
+
+  .article-footer { margin-top: 4rem; padding-top: 2rem; border-top: 1px solid var(--paper-2); display: flex; justify-content: space-between; align-items: center; }
+  .back-link { font-size: 0.85rem; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-2); text-decoration: none; display: flex; align-items: center; gap: 0.5rem; transition: color 0.15s; }
+  .back-link:hover { color: var(--ink); }
+  footer { border-top: 1px solid var(--paper-2); padding: 2.5rem; display: flex; justify-content: space-between; align-items: center; max-width: calc(var(--max) + 4rem); margin: 0 auto; }
+  footer span { font-size: 0.82rem; color: var(--ink-3); }
+  footer .footer-links { display: flex; gap: 1.5rem; }
+  footer a { font-size: 0.82rem; color: var(--ink-3); text-decoration: none; transition: color 0.15s; }
+  footer a:hover { color: var(--ink); }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+  @media (max-width: 640px) {
+    nav { padding: 0.75rem 1rem; flex-direction: column; align-items: flex-start; gap: 0.5rem; }
+    .nav-links { gap: 1.25rem; overflow-x: auto; -webkit-overflow-scrolling: touch; flex-wrap: nowrap; width: 100%; padding-bottom: 2px; scrollbar-width: none; }
+    .nav-links::-webkit-scrollbar { display: none; }
+    .nav-links a { white-space: nowrap; }
+    nav { padding: 1rem 1.25rem; }
+    .article-header { padding: 7rem 1.25rem 2.5rem; }
+    .article-body { padding: 0 1.25rem 4rem; }
+    footer { flex-direction: column; gap: 1rem; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="../index.html" class="nav-name">Aidan McGowan</a>
+  <ul class="nav-links">
+    <li><a href="../about.html">About</a></li>
+    <li><a href="../experience.html">Experience</a></li>
+    <li><a href="../writing.html" class="active">Writing</a></li>
+    <li><a href="../rankings.html">Rankings</a></li>
+    <li><a href="../achievements.html">Achievements</a></li>
+    <li><a href="../tenthings.html">10 Things</a></li>
+    <li><a href="../contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="article-header">
+  <div class="article-meta">
+    <span class="article-tag">Lifestyle</span>
+    <span class="article-meta-divider"></span>
+    <span class="article-date">December 2025</span>
+  </div>
+  <h1>2026 Ins and Outs</h1>
+</div>
+
+<div class="article-body">
+  <div class="article-content">
+
+    <div class="io-section">
+      <div class="io-label">In</div>
+
+      <div class="io-item">
+        <div class="io-item-title">Vodka Sauce</div>
+        <div class="io-item-body"></div>
+      </div>
+
+      <div class="io-item">
+        <div class="io-item-title">Movies in Theater</div>
+        <div class="io-item-body"></div>
+      </div>
+
+      <div class="io-item">
+        <div class="io-item-title">15,000 Steps</div>
+        <div class="io-item-body"></div>
+      </div>
+
+      <div class="io-item">
+        <div class="io-item-title">Going to the Doctor When Something Feels Off</div>
+        <div class="io-item-body"></div>
+      </div>
+
+      <div class="io-item">
+        <div class="io-item-title">One-on-One Hangs</div>
+        <div class="io-item-body"></div>
+      </div>
+
+      <div class="io-item">
+        <div class="io-item-title">Legos</div>
+        <div class="io-item-body"></div>
+      </div>
+
+      <div class="io-item">
+        <div class="io-item-title">Written Correspondence</div>
+        <div class="io-item-body"></div>
+      </div>
+
+      <div class="io-item">
+        <div class="io-item-title">Trains</div>
+        <div class="io-item-body"></div>
+      </div>
+
+      <div class="io-item">
+        <div class="io-item-title">Telling People You Want Them to Come Instead of That They Can Come If They Want</div>
+        <div class="io-item-body"></div>
+      </div>
+
+    </div>
+
+    <hr class="article-divider">
+
+    <div class="io-section">
+      <div class="io-label">Out</div>
+
+      <div class="io-item">
+        <div class="io-item-title">Being a Few Minutes Late</div>
+        <div class="io-item-body"></div>
+      </div>
+
+      <div class="io-item">
+        <div class="io-item-title">Investment Banking</div>
+        <div class="io-item-body"></div>
+      </div>
+
+      <div class="io-item">
+        <div class="io-item-title">Swearing When It's Unnecessary</div>
+        <div class="io-item-body"></div>
+      </div>
+
+      <div class="io-item">
+        <div class="io-item-title">Pardon My Take</div>
+        <div class="io-item-body"></div>
+      </div>
+
+      <div class="io-item">
+        <div class="io-item-title">Watching Sports That Aren't Big Games</div>
+        <div class="io-item-body"></div>
+      </div>
+
+      <div class="io-item">
+        <div class="io-item-title">Texting That You're Here (Varies by Counterparty)</div>
+        <div class="io-item-body"></div>
+      </div>
+
+    </div>
+
+    <div class="article-footer">
+      <a href="../writing.html" class="back-link">← All writing</a>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <span>© 2026 Aidan McGowan</span>
+  <div class="footer-links">
+    <a href="https://www.linkedin.com/in/aidan-mcgowan-656474179/">LinkedIn</a>
+    <a href="https://x.com/mcgowanaidan_?s=21">Twitter</a>
+    <a href="mailto:aidanmcgowan2@gmail.com">Email</a>
+  </div>
+</footer>
+
+</body>
+</html>
